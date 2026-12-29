@@ -29,7 +29,7 @@ export const FEATURES = {
     "Advanced AI",
     "Custom theme builder",
     "Integrated debugging tools",
-    "Multi-language support",
+    "Rust, C# and Swift support",
   ],
   collaboration: [
     "Real-time pair programming",

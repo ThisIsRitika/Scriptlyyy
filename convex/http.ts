@@ -27,7 +27,7 @@ http.route({
         if (payload.meta.event_name === "order_created") {
           const { data } = payload;
   
-          const { success } = await ctx.runMutation(api.users.upgradeToPro, {
+          const { success } = await ctx.runMutation(internal.users.upgradeToPro, {
             email: data.attributes.user_email,
             lemonSqueezyCustomerId: data.attributes.customer_id.toString(),
             lemonSqueezyOrderId: data.id,

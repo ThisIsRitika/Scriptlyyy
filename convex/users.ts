@@ -1,6 +1,6 @@
 //convex/users.ts
 import { v } from "convex/values";
-import { mutation, query } from "./_generated/server";
+import { internalMutation, mutation, query } from "./_generated/server";
 
 export const syncUser = mutation({
   args: {
@@ -43,7 +43,7 @@ export const getUser = query({
   },
 });
 
-export const upgradeToPro = mutation({
+export const upgradeToPro = internalMutation({
   args: {
     email: v.string(),
     lemonSqueezyCustomerId: v.string(),
