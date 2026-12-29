@@ -1,8 +1,6 @@
 import { auth } from "@clerk/nextjs/server";
-import { ConvexHttpClient } from "convex/browser";
 import { NextResponse } from "next/server";
-import { api } from "../../../../convex/_generated/api";
-import { COMPILERS, isProLanguage } from "@/lib/languages";
+import { COMPILERS } from "@/lib/languages";
 
 const API_URL = "https://api.onlinecompiler.io/api/run-code-sync/";
 
@@ -26,12 +24,6 @@ export async function POST(request: Request) {
   if (new TextEncoder().encode(code).length > 100_000) return fail("Code is over 100 KB", 413);
 
   try {
-    if (isProLanguage(language)) {
-      const convex = new ConvexHttpClient(process.env.NEXT_PUBLIC_CONVEX_URL!);
-      const user = await convex.query(api.users.getUser, { userId });
-      if (!user?.isPro) return fail("Pro subscription required to use this language", 403);
-    }
-
     const response = await fetch(API_URL, {
       method: "POST",
       headers: { Authorization: apiKey, "Content-Type": "application/json" },
