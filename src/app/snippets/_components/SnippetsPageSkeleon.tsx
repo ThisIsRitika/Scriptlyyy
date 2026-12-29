@@ -1,3 +1,4 @@
+//src\app\snippets\_components\SnippetsPageSkeleon.tsx
 const CardSkeleton = () => (
     <div className="relative group">
       <div className="bg-[#1e1e2e]/80 rounded-xl border border-[#313244]/50 overflow-hidden h-[280px]">

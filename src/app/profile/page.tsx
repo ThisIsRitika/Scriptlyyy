@@ -1,3 +1,4 @@
+//src\app\profile\page.tsx
 "use client";
 import { useUser } from "@clerk/nextjs";
 import { usePaginatedQuery, useQuery } from "convex/react";

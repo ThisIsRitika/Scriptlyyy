@@ -1,3 +1,4 @@
+//src\app\snippets\[id]\_components\CommentContent.tsx
 import CodeBlock from "./CodeBlock";
 
 function CommentContent({ content }: { content: string }) {

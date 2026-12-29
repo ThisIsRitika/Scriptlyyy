@@ -1,3 +1,4 @@
+//src\app\pricing\_components\FeatureItem.tsx
 import { Check } from "lucide-react";
 
 const FeatureItem = ({ children }: { children: React.ReactNode }) => (

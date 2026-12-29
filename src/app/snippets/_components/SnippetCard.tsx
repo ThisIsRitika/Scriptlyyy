@@ -1,3 +1,4 @@
+//src\app\snippets\_components\SnippetCard.tsx
 "use client";
 import { Snippet } from "@/types";
 import { useUser } from "@clerk/nextjs";

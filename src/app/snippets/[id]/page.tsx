@@ -1,3 +1,4 @@
+//src\app\snippets\[id]\page.tsx
 "use client";
 
 import React from 'react'

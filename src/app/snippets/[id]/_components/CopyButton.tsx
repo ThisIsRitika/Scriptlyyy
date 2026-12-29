@@ -1,3 +1,4 @@
+//src\app\snippets\[id]\_components\CopyButton.tsx
 "use client";
 
 import { Check, Copy } from "lucide-react";

@@ -1,3 +1,4 @@
+//src\app\pricing\_constants\index.ts
 import { Boxes, Globe, RefreshCcw, Shield } from "lucide-react";
 
 export const ENTERPRISE_FEATURES = [

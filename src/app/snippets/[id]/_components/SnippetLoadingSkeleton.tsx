@@ -1,3 +1,4 @@
+//src\app\snippets\[id]\_components\SnippetLoadingSkeleton.tsx
 import NavigationHeader from "@/components/NavigationHeader";
 
 function SnippetLoadingSkeleton() {

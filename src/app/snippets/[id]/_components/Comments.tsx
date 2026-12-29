@@ -1,3 +1,4 @@
+//src\app\snippets\[id]\_components\Comments.tsx
 import { SignInButton, useUser } from "@clerk/nextjs";
 import { Id } from "../../../../../convex/_generated/dataModel";
 import { useState } from "react";

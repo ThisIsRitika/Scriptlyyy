@@ -1,3 +1,4 @@
+//src\app\profile\_components\ProfileHeader.tsx
 import { useQuery } from "convex/react";
 import { api } from "../../../../convex/_generated/api";
 import { Activity, Code2, Star, Timer, TrendingUp, Trophy, UserIcon, Zap } from "lucide-react";

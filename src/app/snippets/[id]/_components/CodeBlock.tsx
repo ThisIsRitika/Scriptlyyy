@@ -1,3 +1,4 @@
+//src\app\snippets\[id]\_components\CodeBlock.tsx
 import SyntaxHighlighter from "react-syntax-highlighter";
 import { atomOneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
 import CopyButton from "./CopyButton";

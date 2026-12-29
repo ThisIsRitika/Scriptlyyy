@@ -1,3 +1,4 @@
+//src\app\pricing\_components\UpgradeButton.tsx
 import { Zap } from "lucide-react";
 import Link from "next/link";
 

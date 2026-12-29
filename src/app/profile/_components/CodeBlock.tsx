@@ -1,3 +1,4 @@
+//src\app\profile\_components\CodeBlock.tsx
 "use client";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { useState } from "react";
